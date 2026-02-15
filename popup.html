@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>豆包暗黑模式</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="logo">🌙</div>
+      <h1>豆包暗黑模式</h1>
+    </div>
+
+    <div class="toggle-section">
+      <div class="toggle-info">
+        <span class="label">暗黑模式</span>
+        <span class="status" id="statusText">已启用</span>
+      </div>
+      <label class="switch">
+        <input type="checkbox" id="darkToggle" checked>
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="hint">
+      <p>🔒 仅修改页面主题，不读取任何数据</p>
+      <p>💡 官方已内置暗黑样式，本扩展只是帮你开启它</p>
+    </div>
+
+    <div class="footer">
+      <span>v1.0.0</span>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
